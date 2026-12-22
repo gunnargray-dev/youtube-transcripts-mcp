@@ -2,6 +2,8 @@
 
 # YouTube Transcripts MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gunnargray-dev-youtube-transcripts-mcp-4ece5d6c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gunnargray-dev-youtube-transcripts-mcp-4ece5d6c)
+
 > **Hosted version (no setup):** [apify.com/parallelstudio/youtube-transcripts-mcp](https://apify.com/parallelstudio/youtube-transcripts-mcp). Connect any MCP client to `https://parallelstudio--youtube-transcripts-mcp.apify.actor/mcp` with your Apify token, pay per call. This repo is the open-source code; you can also run it locally with `npm install && npm run build && node dist/index.js` (stdio).
 
 <!-- mcp-name: io.github.gunnargray-dev/youtube-transcripts-mcp -->
